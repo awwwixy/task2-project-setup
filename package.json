@@ -1,0 +1,12 @@
+{
+  "name": "task2-project-setup",
+  "version": "1.0.0",
+  "description": "Налаштування проєкту з локальною JavaScript-бібліотекою та прикладом використання",
+  "type": "module",
+  "scripts": {
+    "install:example": "cd task1-example && npm install",
+    "start": "cd task1-example && npm start"
+  },
+  "author": "Viktoriia Slyviuk",
+  "license": "MIT"
+}
