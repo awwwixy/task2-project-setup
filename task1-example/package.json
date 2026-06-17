@@ -1,0 +1,15 @@
+{
+  "name": "task1-example",
+  "version": "1.0.0",
+  "description": "Приклад використання локальної бібліотеки task1-library",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "task1-library": "file:../task1-library"
+  },
+  "author": "Viktoriia Slyviuk",
+  "license": "MIT"
+}
